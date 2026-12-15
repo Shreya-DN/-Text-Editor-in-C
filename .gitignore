@@ -1,0 +1,7 @@
+a.out
+text_editor
+*.o
+
+.vscode/
+*.swp
+*.swo
