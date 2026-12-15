@@ -1,9 +1,4 @@
 /*
-Name: shreya D N
-Admission ID: 26018_229
-project : Text editor
-submission date : 15/12/2026
-
 Description:
 
 Developed a command-line-based Text Editor using C programming. The project uses a Doubly Linked List to manage document lines and Dynamic Array Stacks to implement multiple-level Undo and Redo operations. It supports text insertion, deletion, cursor navigation, file handling, search and replace, copy, cut, and paste operations. Dynamic memory allocation is used to manage document content efficiently.
